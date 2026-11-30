@@ -32,7 +32,8 @@ body {
   margin: 0;
 }
 
-.cv {
+/* typst emit plain html, so we style by its structure */
+#cv {
   box-sizing: border-box;
   max-width: 640pt;
   margin: 10pt auto;
@@ -45,21 +46,17 @@ body {
   line-height: 1.55;
 }
 
-.cv a {
+#cv a {
   color: inherit;
 }
 
-.cv-header {
-  margin-bottom: 4pt;
-}
-
-.cv-name {
+#cv > h1 {
   font-size: var(--fs-name);
   font-weight: 700;
   margin: 0 0 2pt;
 }
 
-.cv-contact {
+#cv > h1 + ul {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
@@ -68,38 +65,34 @@ body {
   color: var(--muted);
 }
 
-.cv-contact li:not(:first-child)::before {
+#cv > h1 + ul li:not(:first-child)::before {
   content: "•";
   margin: 0 0.5em;
 }
 
-.cv-profile {
+#cv > p {
   margin: 4pt 0 0;
   text-align: justify;
 }
 
-.cv-section {
-  margin-top: 12pt;
-}
-
-.section-title {
+#cv > h2 {
   font-size: var(--fs-section);
   font-weight: 700;
   letter-spacing: 0.5pt;
   border-bottom: 0.6pt solid var(--accent);
-  margin: 0 0 8pt;
+  margin: 12pt 0 8pt;
   padding-bottom: 3pt;
 }
 
-.entry {
+#cv > div {
   margin-bottom: 9pt;
 }
 
-.entry + .entry {
+#cv > div + div {
   margin-top: 8pt;
 }
 
-.entry-head {
+#cv > div > div:first-child {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
@@ -107,7 +100,7 @@ body {
   margin-bottom: 4pt;
 }
 
-.entry-title-line {
+#cv h3 {
   display: flex;
   align-items: baseline;
   gap: 4pt;
@@ -118,38 +111,35 @@ body {
   line-height: inherit;
 }
 
-.entry-title {
-  font-weight: 700;
-}
-
-.icon-link {
+#cv h3 a {
   line-height: 1;
 }
 
-.icon-link img {
-  height: 0.85em;
+#cv h3 img {
+  display: block;
+  height: 11pt;
   width: auto;
-  vertical-align: -0.05em;
 }
 
-.entry-date {
+#cv > div > div:first-child > p {
+  margin: 0;
   color: var(--muted);
   font-style: italic;
   white-space: nowrap;
 }
 
-.entry-body p {
+#cv > div > p {
   margin: 0 0 3pt;
   text-align: justify;
 }
 
-.entry-body ul {
+#cv > div > ul {
   list-style: disc;
   margin: 0 0 2pt;
   padding-left: 1.1em;
 }
 
-.entry-body ul li::marker {
+#cv > div > ul li::marker {
   color: var(--muted);
 }
 
@@ -190,13 +180,13 @@ body {
 }
 
 @media (max-width: 560pt) {
-  .cv {
+  #cv {
     margin: 0;
     padding: 24pt 18pt;
     max-width: none;
   }
 
-  .entry-head {
+  #cv > div > div:first-child {
     flex-direction: column;
     align-items: flex-start;
     gap: 1pt;
@@ -231,7 +221,7 @@ body {
     display: none;
   }
 
-  .cv {
+  #cv {
     padding-bottom: calc(90px + env(safe-area-inset-bottom, 0px));
   }
 }

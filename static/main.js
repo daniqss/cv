@@ -29,7 +29,7 @@ function detectLanguage() {
 }
 
 function showCvError(language) {
-  document.getElementById("cv-root").remove();
+  document.getElementById("cv").remove();
 
   const error = document.getElementById("cv-error");
   error.textContent = language.errorMessage;
@@ -42,11 +42,11 @@ function showCvError(language) {
   error.style.display = "block";
 }
 
+// the typst html export emits the cv as plain semantic html directly in <body>
 function extractCvContent(html) {
   const parsed = new DOMParser().parseFromString(html, "text/html");
-  const content = parsed.getElementById("cv");
-  if (!content) throw new Error("missing #cv content");
-  return content;
+  if (!parsed.body.firstElementChild) throw new Error("empty cv content");
+  return parsed.body.childNodes;
 }
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -61,6 +61,6 @@ document.addEventListener("DOMContentLoaded", () => {
       return response.text();
     })
     .then(extractCvContent)
-    .then((content) => document.getElementById("cv-root").replaceWith(content))
+    .then((content) => document.getElementById("cv").replaceChildren(...content))
     .catch(() => showCvError(language));
 });
