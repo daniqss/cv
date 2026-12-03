@@ -10,16 +10,27 @@
     email: "danielqueijo14@gmail.com",
   ),
   profile: [
-    Desenvolvedor de software cursando cuarto ano de Enxeñaría Informática, mención en
-    Enxeñaría de Computadores, con especial interese en sistemas embebidos, software de baixo
-    nivel e Linux para dispositivos dedicados. Gañador do premio ao mellor proxecto Open Source
-    no HackUDC 2026. Experiencia en desenvolvemento de sistemas, bare metal, web e Linux,
-    en proxectos Open Source realizados en equipo e en solitario.
-    En busca da miña primeira experiencia laboral para aportar valor en proxectos reais e desafiantes.
+    Desenvolvedor de software embebido en prácticas en Alén Space, traballando en aplicacións
+    embebidas para SDR. Graduado en Enxeñaría Informática, cun TFG
+    cualificado con Matrícula de Honra. Gañador do premio ao mellor proxecto Open Source no
+    HackUDC 2026. Especial interese en programación de sistemas, software de baixo nivel e o
+    ecosistema Linux.
   ],
   sections: (
     (
       title: "Experiencia",
+      entries: (
+        (
+          title: "Alén Space — Desenvolvedor de software embebido en prácticas",
+          date: "Setembro 2026 — Actualidade",
+          body: [
+            Aplicacións embebidas para radios definidas por software en CubeSats.
+          ],
+        ),
+      ),
+    ),
+    (
+      title: "Proxectos",
       entries: (
         (
           title: "Gbeed",
@@ -28,6 +39,7 @@
           deploy: "https://daniqss.github.io/gbeed",
           body: [
             Emulador de Game Boy escrito en Rust usando Raylib, co obxectivo de crear unha consola DIY.
+            Traballo de Fin de Grao, cualificado con Matrícula de Honra.
             #v(3pt)
             #bullet[
               Deseñei unha arquitectura modular cun núcleo do emulador agnóstico ao frontend, o que
@@ -71,14 +83,6 @@
               issues/PR, changelogs e boas prácticas Git/GitHub (Conventional Commits, Git Branching).]
           ],
         ),
-        (
-          title: "Interactive Keyboard",
-          date: "Marzo — Xuño 2025",
-          body: [
-            #bullet[Aplicación multiplataforma (Tauri + React) controlable tamén desde un microcontrolador
-              e despregada en formato web e como aplicación para Linux e Windows.]
-          ],
-        ),
       ),
     ),
     (
@@ -95,7 +99,7 @@
               en frecuencia, modulacións dixitais e codificación de canle para detección e corrección de erros.]
             #bullet[Análise de rendemento, optimización con instrucións SIMD e implementación de
               algoritmos paralelos con OpenMPI.]
-            #bullet[Procesamento de linguaxe con Flex e Bison. Ensamblador de LR35902 (Game Boy) como
+            #bullet[Procesamento de linguaxe con Flex e Bison. Ensamblador de Sharp SM83 (CPU da Game Boy) como
               proxecto final, compatible co toolchain RGBDS da comunidade.]
           ],
         ),
@@ -108,7 +112,7 @@
           title: none,
           date: none,
           body: [
-            #bullet[Administración avanzada de Linux e NixOS; contribuidor Open Source ao ecosistema de Nix.]
+            #bullet[Entusiasta de Nix; infraestrutura e contornos de desenvolvemento reproducibles con Nix.]
             #bullet[Cómodo con varios stacks: C embebido / bare metal, Rust, Python, uso de Docker e desenvolvemento web (HTML, CSS, JavaScript/TypeScript e React).]
             #bullet[Idiomas: bilingüe galego e español; inglés con nivel B2.]
           ],

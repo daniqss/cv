@@ -9,17 +9,35 @@
     phone: "+34 664 57 12 88",
     email: "danielqueijo14@gmail.com",
   ),
+
   profile: [
-    Software developer in the fourth year of a Computer Engineering degree, majoring in
-    Computer Engineering (Ingeniería de Computadores), with a strong interest in embedded systems, low-level
-    software and Linux for dedicated devices. Winner of the Best Open Source Project award
-    at HackUDC 2026. Experience in systems development, bare metal, web and Linux,
-    on Open Source projects both as part of a team and solo.
-    Looking for my first professional experience to add value on real, challenging projects.
+    Embedded Software Engineer Intern at Alén Space, developing embedded applications for SDR.
+    Computer Engineering graduate, with a bachelor's thesis graded with distinction.
+    Winner of the Best Open Source Project award at HackUDC 2026.
+    Strong interest in systems programming, low-level software and the Linux ecosystem.
   ],
+
   sections: (
     (
       title: "Experience",
+      entries: (
+        (
+          title: "Alén Space — Embedded Software Engineer Intern",
+          date: "September 2026 — Present",
+          body: [
+            Embedded applications for software defined radios (SDR) on CubeSats.
+            // TODO: ns q podo ponher/contar
+            // #v(3pt)
+            // #bullet[TODO]
+            // #bullet[TODO]
+            // #bullet[TODO]
+          ],
+        ),
+      ),
+    ),
+
+    (
+      title: "Projects",
       entries: (
         (
           title: "Gbeed",
@@ -28,6 +46,7 @@
           deploy: "https://daniqss.github.io/gbeed",
           body: [
             Game Boy emulator written in Rust using Raylib, aiming to build a DIY console.
+            Bachelor's thesis, graded with distinction.
             #v(3pt)
             #bullet[
               Designed a modular architecture with a frontend-agnostic emulator core, enabling
@@ -52,6 +71,7 @@
             ]
           ],
         ),
+
         (
           title: "Stepcode",
           date: "February 2026",
@@ -71,16 +91,9 @@
               templates, changelogs and Git/GitHub best practices (Conventional Commits, Git Branching).]
           ],
         ),
-        (
-          title: "Interactive Keyboard",
-          date: "March — June 2025",
-          body: [
-            #bullet[Cross-platform application (Tauri + React), also controllable from a microcontroller
-              and deployed as a web app and as a desktop app for Linux and Windows.]
-          ],
-        ),
       ),
     ),
+
     (
       title: "Education",
       entries: (
@@ -95,12 +108,13 @@
               analysis, digital modulations and channel coding for error detection and correction.]
             #bullet[Performance analysis, optimization with SIMD instructions and implementation of
               parallel algorithms with OpenMPI.]
-            #bullet[Language processing with Flex and Bison. LR35902 (Game Boy) assembler as a
+            #bullet[Language processing with Flex and Bison. Sharp SM83 (Game Boy CPU) assembler as a
               final project, compatible with the community's RGBDS toolchain.]
           ],
         ),
       ),
     ),
+
     (
       title: "Additional skills",
       entries: (
@@ -108,7 +122,7 @@
           title: none,
           date: none,
           body: [
-            #bullet[Advanced Linux and NixOS administration; Open Source contributor to the Nix ecosystem.]
+            #bullet[Nix enthusiast; reproducible infrastructure and development environments using Nix.]
             #bullet[Comfortable across several stacks: embedded/bare metal C, Rust, Python, Docker and web development (HTML, CSS, JavaScript/TypeScript and React).]
             #bullet[Languages: native Galician and Spanish speaker; English with B2 level.]
           ],
